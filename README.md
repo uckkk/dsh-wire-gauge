@@ -1,0 +1,11 @@
+# dsh-wire-gauge · 电线线径选择
+
+## 工具
+
+- `wire_gauge`：电线线径选择：按参数精确计算，返回详细结果。
+
+纯 Node 实现，无网络依赖。
+
+```bash
+dsh plugin add github:uckkk/dsh-wire-gauge
+```
